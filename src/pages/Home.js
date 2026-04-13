@@ -1,10 +1,12 @@
 import React from "react";
-import { Box } from "@mui/material";
+import { Box, Typography } from "@mui/material";
 
 const Home = () => {
   return (
-    <Box sx={{ color: "white" }}>
-      Betway UI Home Loaded
+    <Box>
+      <Typography variant="h5">
+        Betway UI Home Loaded
+      </Typography>
     </Box>
   );
 };
